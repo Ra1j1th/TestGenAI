@@ -4,3 +4,5 @@ robotframework-requests==0.9.5
 # ── Post-install step ────────────────────────────────────────
 # After pip install -r requirements.txt, run: rfbrowser init
 # This installs the Playwright browsers managed by robotframework-browser.
+
+Hi this is a test to make sure the git hub mcp works
